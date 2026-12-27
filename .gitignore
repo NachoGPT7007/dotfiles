@@ -10,3 +10,6 @@
 private/
 home/
 original/
+
+# Optional local artwork
+/kitty-rice/portrait.png

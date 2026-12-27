@@ -1,0 +1,29 @@
+{
+  "display": {
+    "separator": " ",
+    "key": { "width": 14 },
+    "percent": { "type": ["num", "bar"] },
+    "color": { "output": "#d5e1df" },
+    "bar": { "width": 12, "char": { "elapsed": "━", "total": "─" },
+      "border": { "left": "", "right": "" },
+      "color": { "elapsed": "#7fd4c1", "total": "#58666e" } }
+  },
+  "modules": [
+    { "type": "custom", "format": "{#48;2;244;156;180;38;2;32;27;38;1}  01  SYSTEM  {#}  {#38;2;244;156;180}━━━━━━━━━━━━━━━━━━━━━━━━━━━━{#}" },
+    { "type": "os", "key": "    OS", "keyColor": "#f49cb4", "format": "{name} {version-id}" },
+    { "type": "kernel", "key": "    Kernel", "keyColor": "#f49cb4", "format": "{release}" },
+    { "type": "uptime", "key": "    Uptime", "keyColor": "#f49cb4" },
+    "break",
+    { "type": "custom", "format": "{#48;2;139;190;244;38;2;22;31;47;1}  02  SESSION {#}  {#38;2;139;190;244}━━━━━━━━━━━━━━━━━━━━━━━━━━━━{#}" },
+    { "type": "wm", "key": "    WM", "keyColor": "#8bbef4" },
+    { "type": "display", "key": "    Display", "keyColor": "#8bbef4", "format": "{width} × {height}{?refresh-rate}   {refresh-rate} Hz{?}" },
+    { "type": "terminal", "key": "    Term", "keyColor": "#8bbef4" },
+    { "type": "shell", "key": "    Shell", "keyColor": "#8bbef4" },
+    "break",
+    { "type": "custom", "format": "{#48;2;127;212;193;38;2;17;36;34;1}  03  MACHINE {#}  {#38;2;127;212;193}━━━━━━━━━━━━━━━━━━━━━━━━━━━━{#}" },
+    { "type": "cpu", "key": "    CPU", "keyColor": "#7fd4c1", "format": "{name}" },
+    { "type": "gpu", "key": "  󰢮  GPU", "keyColor": "#7fd4c1", "format": "{name}" },
+    { "type": "memory", "key": "    RAM", "keyColor": "#7fd4c1", "format": "{percentage-bar}  {used} / {total}" },
+    { "type": "disk", "key": "    Disk", "keyColor": "#7fd4c1", "folders": "/", "format": "{size-percentage-bar}  {size-used} / {size-total}" }
+  ]
+}

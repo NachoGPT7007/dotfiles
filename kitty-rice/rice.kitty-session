@@ -1,0 +1,8 @@
+new_tab Rice
+layout grid
+cd .
+launch --var rice_quartet=1 --title System zsh -f ./info.zsh tile
+focus
+launch --var rice_quartet=1 --title Spectrum zsh -f ./info.zsh audio
+launch --var rice_quartet=1 --title Clock zsh -f ./info.zsh clock
+launch --var rice_quartet=1 --title Rain zsh -f ./info.zsh rain

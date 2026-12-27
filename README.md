@@ -12,6 +12,8 @@ A macOS-inspired desktop with scrolling tiling. Three fingers left or right scro
 
 ## Terminal
 
+[Optional Kitty rice](kitty-rice/) adds on-demand panes and a four-pane showcase to the same frosted palette. Run `sh kitty-rice/run.sh` from this repository to try it in a separate instance.
+
 ![Kitty with a translucent background, Starship prompt and color-coded Fastfetch keys](screenshots/fastfetch.png)
 
 The prompt uses a muted rainbow. Fastfetch groups the system, session, desktop and usage labels by color. The memory and disk bars show percentages only.
