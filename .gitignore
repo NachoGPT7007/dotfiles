@@ -1,0 +1,12 @@
+# Keep local archives and drafts outside the published tree.
+*.tar*
+*.zip
+*.bak*
+*.key
+*.pem
+*.log
+*~
+.env*
+private/
+home/
+original/
